@@ -8807,6 +8807,12 @@
     name = "Zhenbo Li";
     matrix = "@zhenbo:matrix.org";
   };
+  engelsm = {
+    email = "marlon.engels21@gmail.com";
+    github = "engelsm";
+    githubId = 82509769;
+    name = "Marlon Engels";
+  };
   enkarterisi = {
     name = "xNefas";
     email = "enkarterisi@proton.me";
